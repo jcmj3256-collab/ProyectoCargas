@@ -1,10 +1,9 @@
-# Proyecto Cargas
-
 # Simulador de Cargas Eléctricas, Fuerzas y Campo Eléctrico
 
 **Asignatura:** Mecánica y Electromagnetismo (Tercer Parcial)  
-**Integrantes:** Muñoz Jaimes Jose Carlos - 2026630430  
-**Grupo:** 2CV2
+**Integrantes:** Muñoz Jaimes Jose Carlos  
+**Grupo:** 2CV2  
+**Profesor:** David Coyac  
 
 ## Descripción
 Aplicación interactiva desarrollada en Python para simular sistemas de cargas eléctricas puntuales en 1D (eje $x$) y 2D (plano $xy$). El programa aplica la ley de Coulomb y el principio de superposición para calcular:
@@ -20,14 +19,18 @@ Aplicación interactiva desarrollada en Python para simular sistemas de cargas e
   - `numpy`: Cálculo vectorial y operaciones numéricas.
   - `matplotlib`: Generación de gráficas de cargas, vectores (`quiver`) y líneas de campo (`streamplot`).
 
-## Estructura del Proyecto
-- `calculos.py`: Módulo con las funciones del modelo físico (ley de Coulomb vectorial, superposición de fuerzas y cálculo de campo eléctrico).
-- `interfaz.py`: Interfaz de usuario en Streamlit, validaciones de entrada (posiciones únicas y prevención de singularidades) y renderizado gráfico.
-- `requerimientos.txt`: Lista de dependencias necesarias para ejecutar el proyecto.
+## Estructura del Repositorio
+- `ProyectoCargas/calculos.py`: Módulo con las funciones del modelo físico (ley de Coulomb vectorial, superposición de fuerzas y cálculo de campo eléctrico).
+- `ProyectoCargas/interfaz.py`: Interfaz de usuario en Streamlit, validaciones de entrada (posiciones únicas y prevención de singularidades) y renderizado gráfico.
+- `ProyectoCargas/requerimientos.txt`: Lista de dependencias necesarias para ejecutar el proyecto.
+- `ProyectoCargas.pdf`: Reporte técnico con el fundamento teórico, casos de prueba, cálculos manuales y análisis físico.
 
-## Instalación y Ejecución
+---
 
-1. Clonar o descargar este repositorio y abrir una terminal dentro de la carpeta del proyecto.
-2. Instalar las librerías necesarias:
+## Ejecución Rápida (Si las librerías ya están instaladas)
+
+Si ya cuentas con `streamlit`, `numpy` y `matplotlib` instalados en tu entorno de Python:
+
+1. Abre una terminal (PowerShell o terminal de VS Code) dentro de la carpeta `ProyectoCargas` (donde está `interfaz.py`):
    ```powershell
-   python -m pip install -r requerimientos.txt
+   cd ProyectoCargas
