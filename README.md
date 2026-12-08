@@ -3,7 +3,7 @@
 **Asignatura:** Mecánica y Electromagnetismo (Tercer Parcial)  
 **Integrante:** Muñoz Jaimes Jose Carlos  
 **Grupo:** 2CV2  
-**Profesor:** David Coyac  
+**Profesor:** David Coyac Correa    
 
 ## Descripción
 
